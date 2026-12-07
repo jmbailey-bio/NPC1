@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Cite the author, manuscript title, and DOI when referencing this preprint."
+title: "Niemann-Pick disease type C: functional genomics, alternating-access sterol-tunnel SASA, and lysosomal-pH oxysterol design"
+type: software
+authors:
+  - family-names: "Bailey"
+    given-names: "Jacob M."
+    affiliation: "Independent Researcher"
+    email: "jacob.michael.bailey@gmail.com"
+    orcid: "https://orcid.org/0009-0000-6433-5772"
+version: "1.0.0"
+date-released: "2026-12-07"
+doi: "10.5281/zenodo.24946398"
+repository-code: "https://github.com/jmbailey-bio/NPC1"
+license: "MIT"
+preferred-citation:
+  type: article
+  title: "Niemann-Pick disease type C: functional genomics, alternating-access sterol-tunnel SASA, and lysosomal-pH oxysterol design"
+  authors:
+    - family-names: "Bailey"
+      given-names: "Jacob M."
+      affiliation: "Independent Researcher"
+      email: "jacob.michael.bailey@gmail.com"
+      orcid: "https://orcid.org/0009-0000-6433-5772"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.24946398"
+  url: "https://github.com/jmbailey-bio/NPC1"

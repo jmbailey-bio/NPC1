@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "certificate_id": "cert-2749d0b9e9e7",
+  "issued_at_utc": "2026-12-07T17:23:28Z",
+  "topic_id": "NPC1",
+  "project": "frontier-raredisease-genomics",
+  "workspace": "2026-12-07-raredisease-npc1",
+  "pdf_filename": "NPC1_Translational_Pharmacology_Preprint.pdf",
+  "pdf_sha256": "6bb7cb5c27df0d1f5f26e0920c5b995fb12ad5406ce4186d6df62e8f41f7d68c",
+  "pdf_bytes": 2928224,
+  "preproof_lint_passed": true,
+  "rigor_score": 100,
+  "rigor_grade": "A+",
+  "proof_board": {
+    "proof1_forensics": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "proof2_visual_pdf": "antigravity/gemini-4-neon:xhigh",
+    "proof3_reviewer2_pi": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "final_signoff": "claudeAgent/claude-sonnet-5-5:xhigh",
+    "independent_families": [
+      "antigravity",
+      "claudeagent"
+    ]
+  },
+  "certified": true,
+  "lint_excerpt": "{\n  \"passed\": true,\n  \"workspace\": \"2026-12-07-raredisease-npc1\",\n  \"critical_count\": 0,\n  \"warning_count\": 0,\n  \"checks_passed\": [\n    \"py_compile (8 scripts)\",\n    \"no_hardcoded_local_paths\",\n    \"no_leaked_secrets\",\n    \"gitignore_hygien"
+}
